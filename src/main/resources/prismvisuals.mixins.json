@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.abdel.prism.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["TimeMixin", "WeatherMixin", "TpsMixin", "ParticleMixin", "CullMixin", "FovMixin", "HandMixin", "HurtCamMixin", "FogMixin", "ModelMixin", "ScreenAnimMixin", "TotemMixin", "DropMixin", "NametagMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

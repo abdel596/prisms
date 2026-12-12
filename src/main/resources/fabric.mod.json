@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "prismvisuals",
+  "version": "4.1.0",
+  "name": "Prism Visuals",
+  "description": "Target ESP, ambience, HUD and FPS boost",
+  "environment": "client",
+  "entrypoints": { "client": ["com.abdel.prism.Prism"] },
+  "mixins": ["prismvisuals.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.4", "java": ">=21", "fabric-api": "*" }
+}
